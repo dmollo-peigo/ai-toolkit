@@ -37,3 +37,4 @@ class LoginViewModel: ObservableObject {
         }.resume()
     }
 }
+// test trigger
